@@ -2,6 +2,10 @@
 
 # Laravel Go Scanner Guard HAProxy
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-haproxy?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-haproxy/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-haproxy/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-haproxy/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-scanner-guard-haproxy?style=flat-square)](LICENSE.md)
+
 HAProxy denylist sink for [laravel-go-scanner-guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard). Writes every banned IP and `IPBlocklist` entry as an HAProxy ACL file (one IP or CIDR per line), so banned scanners are rejected by HAProxy before they reach the app.
 
 ```text
